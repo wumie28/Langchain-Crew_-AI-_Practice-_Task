@@ -1,0 +1,5 @@
+ Langchain_core langchain-qrop langchain
+ dotenv
+ langchain_core.output_parsers
+ pydantic
+
